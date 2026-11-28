@@ -42,9 +42,9 @@
           "gender": "mixed",
           "km": null,
           "start_utc": "2026-11-28T12:10:00Z",
-          "state": "live",
+          "state": "results",
           "has_startlist": true,
-          "has_results": false,
+          "has_results": true,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP01MXSR"
         },
         {
@@ -54,9 +54,9 @@
           "gender": "mixed",
           "km": "4x6",
           "start_utc": "2026-11-28T14:15:00Z",
-          "state": "startlist",
+          "state": "results",
           "has_startlist": true,
-          "has_results": false,
+          "has_results": true,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP01MXRL"
         },
         {
@@ -66,8 +66,8 @@
           "gender": "men",
           "km": "10",
           "start_utc": "2026-11-29T12:00:00Z",
-          "state": "scheduled",
-          "has_startlist": false,
+          "state": "startlist",
+          "has_startlist": true,
           "has_results": false,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP01SMSP"
         },
@@ -78,8 +78,8 @@
           "gender": "women",
           "km": "7.5",
           "start_utc": "2026-11-29T15:15:00Z",
-          "state": "scheduled",
-          "has_startlist": false,
+          "state": "startlist",
+          "has_startlist": true,
           "has_results": false,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP01SWSP"
         }
