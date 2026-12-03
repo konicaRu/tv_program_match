@@ -1,40 +1,7 @@
 {
   "source": "match_guide",
-  "fetched_at": "2026-12-02T13:51:22Z",
+  "fetched_at": "2026-12-03T03:45:07Z",
   "broadcasts": [
-    {
-      "broadcast_id": "match-arena-1796234700",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон. Альфа-Банк Кубок Содружества. Масс-старт. Мужчины. Трансляция из Ханты-Мансийска",
-      "type": "unknown",
-      "start_utc": "2026-12-02T18:05:00Z",
-      "end_utc": "2026-12-02T18:55:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-02"
-    },
-    {
-      "broadcast_id": "match-arena-1796237700",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон с Дмитрием Губерниевым",
-      "type": "unknown",
-      "start_utc": "2026-12-02T18:55:00Z",
-      "end_utc": "2026-12-02T19:45:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-02"
-    },
-    {
-      "broadcast_id": "match-arena-1796240700",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон. Альфа-Банк Кубок Содружества. Масс-старт. Женщины. Трансляция из Ханты-Мансийска",
-      "type": "unknown",
-      "start_utc": "2026-12-02T19:45:00Z",
-      "end_utc": "2026-12-02T20:35:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-02"
-    },
     {
       "broadcast_id": "match-arena-1796277900",
       "platform": "MATCH",
@@ -51,7 +18,7 @@
       "platform": "MATCH",
       "channel": "Матч Арена",
       "title": "Биатлон с Дмитрием Губерниевым",
-      "type": "replay",
+      "type": "unknown",
       "start_utc": "2026-12-03T06:55:00Z",
       "end_utc": "2026-12-03T07:45:00Z",
       "url": null,
