@@ -1,18 +1,7 @@
 {
   "source": "match_guide",
-  "fetched_at": "2026-12-05T13:16:26Z",
+  "fetched_at": "2026-12-05T22:41:43Z",
   "broadcasts": [
-    {
-      "broadcast_id": "match-matchtv-1796461800",
-      "platform": "MATCH",
-      "channel": "Матч ТВ",
-      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Мужчины. Прямая трансляция из Ханты-Мансийска",
-      "type": "live",
-      "start_utc": "2026-12-05T09:10:00Z",
-      "end_utc": "2026-12-05T10:30:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-05"
-    },
     {
       "broadcast_id": "match-arena-1796540100",
       "platform": "MATCH",
@@ -353,6 +342,116 @@
       "end_utc": "2026-12-12T02:30:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-11"
+    },
+    {
+      "broadcast_id": "match-strana-1797044400",
+      "platform": "MATCH",
+      "channel": "Матч Страна",
+      "title": "Биатлон. Альфа-Банк Кубок России. Индивидуальная гонка. Женщины. Трансляция из Уфы",
+      "type": "replay",
+      "start_utc": "2026-12-12T03:00:00Z",
+      "end_utc": "2026-12-12T04:25:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-strana-1797049500",
+      "platform": "MATCH",
+      "channel": "Матч Страна",
+      "title": "Биатлон. Альфа-Банк Кубок России. Индивидуальная гонка. Мужчины. Трансляция из Уфы",
+      "type": "replay",
+      "start_utc": "2026-12-12T04:25:00Z",
+      "end_utc": "2026-12-12T06:05:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-matchtv-1797053400",
+      "platform": "MATCH",
+      "channel": "Матч ТВ",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Женщины. Прямая трансляция из Уфы",
+      "type": "live",
+      "start_utc": "2026-12-12T05:30:00Z",
+      "end_utc": "2026-12-12T07:15:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-arena-1797053400",
+      "platform": "MATCH",
+      "channel": "Матч Арена",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Женщины. Прямая трансляция из Уфы",
+      "type": "live",
+      "start_utc": "2026-12-12T05:30:00Z",
+      "end_utc": "2026-12-12T07:15:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-matchtv-1797062400",
+      "platform": "MATCH",
+      "channel": "Матч ТВ",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Мужчины. Прямая трансляция из Уфы",
+      "type": "live",
+      "start_utc": "2026-12-12T08:00:00Z",
+      "end_utc": "2026-12-12T10:00:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-arena-1797062400",
+      "platform": "MATCH",
+      "channel": "Матч Арена",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Мужчины. Прямая трансляция из Уфы",
+      "type": "live",
+      "start_utc": "2026-12-12T08:00:00Z",
+      "end_utc": "2026-12-12T10:00:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-strana-1797077400",
+      "platform": "MATCH",
+      "channel": "Матч Страна",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Женщины. Трансляция из Уфы",
+      "type": "replay",
+      "start_utc": "2026-12-12T12:10:00Z",
+      "end_utc": "2026-12-12T13:55:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-strana-1797092100",
+      "platform": "MATCH",
+      "channel": "Матч Страна",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Мужчины. Трансляция из Уфы",
+      "type": "replay",
+      "start_utc": "2026-12-12T16:15:00Z",
+      "end_utc": "2026-12-12T18:15:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-arena-1797113100",
+      "platform": "MATCH",
+      "channel": "Матч Арена",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Женщины. Трансляция из Уфы",
+      "type": "replay",
+      "start_utc": "2026-12-12T22:05:00Z",
+      "end_utc": "2026-12-12T23:55:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12"
+    },
+    {
+      "broadcast_id": "match-arena-1797119700",
+      "platform": "MATCH",
+      "channel": "Матч Арена",
+      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Мужчины. Трансляция из Уфы",
+      "type": "replay",
+      "start_utc": "2026-12-12T23:55:00Z",
+      "end_utc": "2026-12-13T02:05:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12"
     }
   ]
 }
