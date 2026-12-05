@@ -488,444 +488,444 @@
   "women": {
     "cup_id": "BT2627SWRLCP__SWTS",
     "name": "Women's World Cup Total Score",
-    "as_of": "2026-12-04T10:39:25.647+00:00",
-    "race_count": 3,
+    "as_of": "2026-12-05T10:50:57.027+00:00",
+    "race_count": 4,
     "total_races": 21,
     "url": "https://www.biathlonworld.com/standings",
     "rows": [
       {
         "rank": "1",
-        "name": "OEBERG Elvira",
-        "nat": "SWE",
-        "score": "180",
-        "ibu_id": "BTSWE22602199901"
-      },
-      {
-        "rank": "2",
         "name": "MICHELON Oceane",
         "nat": "FRA",
-        "score": "175",
+        "score": "225",
         "ibu_id": "BTFRA20403200201"
       },
       {
-        "rank": "3",
-        "name": "VITTOZZI Lisa",
-        "nat": "ITA",
-        "score": "154",
-        "ibu_id": "BTITA20402199501"
-      },
-      {
-        "rank": "4",
+        "rank": "2",
         "name": "KNOTTEN Karoline Offigstad",
         "nat": "NOR",
-        "score": "141",
+        "score": "216",
         "ibu_id": "BTNOR20601199501"
       },
       {
-        "rank": "5",
-        "name": "JOHANSEN Marthe Krakstad",
-        "nat": "NOR",
-        "score": "137",
-        "ibu_id": "BTNOR20501199901"
-      },
-      {
-        "rank": "6",
+        "rank": "3",
         "name": "SIMON Julia",
         "nat": "FRA",
-        "score": "122",
+        "score": "212",
         "ibu_id": "BTFRA20910199601"
       },
       {
+        "rank": "4",
+        "name": "OEBERG Elvira",
+        "nat": "SWE",
+        "score": "211",
+        "ibu_id": "BTSWE22602199901"
+      },
+      {
+        "rank": "5",
+        "name": "VITTOZZI Lisa",
+        "nat": "ITA",
+        "score": "209",
+        "ibu_id": "BTITA20402199501"
+      },
+      {
+        "rank": "6",
+        "name": "JOHANSEN Marthe Krakstad",
+        "nat": "NOR",
+        "score": "178",
+        "ibu_id": "BTNOR20501199901"
+      },
+      {
         "rank": "7",
-        "name": "LEINAMO Sonja",
-        "nat": "FIN",
-        "score": "110",
-        "ibu_id": "BTFIN22002200201"
+        "name": "HETTICH-WALZ Janina",
+        "nat": "GER",
+        "score": "143",
+        "ibu_id": "BTGER21606199601"
       },
       {
         "rank": "8",
         "name": "BRAISAZ-BOUCHET Justine",
         "nat": "FRA",
-        "score": "103",
+        "score": "137",
         "ibu_id": "BTFRA20407199601"
       },
       {
         "rank": "9",
         "name": "KIRKEEIDE Maren",
         "nat": "NOR",
-        "score": "96",
+        "score": "133",
         "ibu_id": "BTNOR20103200301"
       },
       {
         "rank": "10",
+        "name": "MAGNUSSON Anna",
+        "nat": "SWE",
+        "score": "128",
+        "ibu_id": "BTSWE23103199501"
+      },
+      {
+        "rank": "11",
+        "name": "LEINAMO Sonja",
+        "nat": "FIN",
+        "score": "126",
+        "ibu_id": "BTFIN22002200201"
+      },
+      {
+        "rank": "12",
+        "name": "TANDREVOLD Ingrid Landmark",
+        "nat": "NOR",
+        "score": "92",
+        "ibu_id": "BTNOR22309199601"
+      },
+      {
+        "rank": "13",
         "name": "ZUK Kamila",
         "nat": "POL",
         "score": "91",
         "ibu_id": "BTPOL21811199701"
       },
       {
-        "rank": "11",
-        "name": "MAGNUSSON Anna",
-        "nat": "SWE",
-        "score": "83",
-        "ibu_id": "BTSWE23103199501"
+        "rank": "14",
+        "name": "GUIGONNAT Gilonne",
+        "nat": "FRA",
+        "score": "89",
+        "ibu_id": "BTFRA22611199801"
       },
       {
-        "rank": "12",
+        "rank": "15",
+        "name": "TANNHEIMER Julia",
+        "nat": "GER",
+        "score": "88",
+        "ibu_id": "BTGER20108200501"
+      },
+      {
+        "rank": "16",
+        "name": "HEIJDENBERG Anna-Karin",
+        "nat": "SWE",
+        "score": "86",
+        "ibu_id": "BTSWE22207200001"
+      },
+      {
+        "rank": "17",
         "name": "JEANMONNOT Lou",
         "nat": "FRA",
         "score": "81",
         "ibu_id": "BTFRA22810199801"
       },
       {
-        "rank": "13",
-        "name": "HETTICH-WALZ Janina",
-        "nat": "GER",
-        "score": "78",
-        "ibu_id": "BTGER21606199601"
+        "rank": "18",
+        "name": "BENED Camille",
+        "nat": "FRA",
+        "score": "75",
+        "ibu_id": "BTFRA20609200001"
       },
       {
-        "rank": "14",
+        "rank": "19",
+        "name": "HOJNISZ-STAREGA Monika",
+        "nat": "POL",
+        "score": "72",
+        "ibu_id": "BTPOL22708199101"
+      },
+      {
+        "rank": "20",
         "name": "HALVARSSON Ella",
         "nat": "SWE",
         "score": "69",
         "ibu_id": "BTSWE22210199901"
       },
       {
-        "rank": "15",
-        "name": "TANDREVOLD Ingrid Landmark",
-        "nat": "NOR",
-        "score": "65",
-        "ibu_id": "BTNOR22309199601"
+        "rank": "21",
+        "name": "GASPARIN Aita",
+        "nat": "SUI",
+        "score": "69",
+        "ibu_id": "BTSUI20902199401"
       },
       {
-        "rank": "16",
+        "rank": "22",
+        "name": "VOIGT Vanessa",
+        "nat": "GER",
+        "score": "63",
+        "ibu_id": "BTGER20710199701"
+      },
+      {
+        "rank": "23",
         "name": "JAKIELA Joanna",
         "nat": "POL",
         "score": "63",
         "ibu_id": "BTPOL20203199901"
       },
       {
-        "rank": "17",
-        "name": "HEIJDENBERG Anna-Karin",
-        "nat": "SWE",
-        "score": "63",
-        "ibu_id": "BTSWE22207200001"
+        "rank": "24",
+        "name": "ZDOUC Dunja",
+        "nat": "AUT",
+        "score": "62",
+        "ibu_id": "BTAUT20301199401"
       },
       {
-        "rank": "18",
+        "rank": "25",
         "name": "TOMINGAS Tuuli",
         "nat": "EST",
         "score": "61",
         "ibu_id": "BTEST20401199501"
       },
       {
-        "rank": "19",
-        "name": "TANNHEIMER Julia",
-        "nat": "GER",
-        "score": "60",
-        "ibu_id": "BTGER20108200501"
-      },
-      {
-        "rank": "20",
-        "name": "GUIGONNAT Gilonne",
-        "nat": "FRA",
-        "score": "60",
-        "ibu_id": "BTFRA22611199801"
-      },
-      {
-        "rank": "21",
+        "rank": "26",
         "name": "ARNEKLEIV Juni",
         "nat": "NOR",
         "score": "58",
         "ibu_id": "BTNOR21702199901"
       },
       {
-        "rank": "22",
-        "name": "HOJNISZ-STAREGA Monika",
-        "nat": "POL",
-        "score": "52",
-        "ibu_id": "BTPOL22708199101"
-      },
-      {
-        "rank": "23",
-        "name": "BENED Camille",
-        "nat": "FRA",
+        "rank": "27",
+        "name": "VOBORNIKOVA Tereza",
+        "nat": "CZE",
         "score": "49",
-        "ibu_id": "BTFRA20609200001"
+        "ibu_id": "BTCZE23105200001"
       },
       {
-        "rank": "24",
-        "name": "GASPARIN Aita",
+        "rank": "28",
+        "name": "BASERGA Amy",
         "nat": "SUI",
-        "score": "48",
-        "ibu_id": "BTSUI20902199401"
+        "score": "44",
+        "ibu_id": "BTSUI22909200001"
       },
       {
-        "rank": "25",
+        "rank": "29",
+        "name": "ANDEXER Anna",
+        "nat": "AUT",
+        "score": "42",
+        "ibu_id": "BTAUT22601200301"
+      },
+      {
+        "rank": "30",
         "name": "CARPELLA Fabiana",
         "nat": "ITA",
         "score": "41",
         "ibu_id": "BTITA22803200401"
       },
       {
-        "rank": "26",
-        "name": "VOIGT Vanessa",
+        "rank": "31",
+        "name": "FICHTNER Marlene",
         "nat": "GER",
         "score": "41",
-        "ibu_id": "BTGER20710199701"
+        "ibu_id": "BTGER21603200301"
       },
       {
-        "rank": "27",
+        "rank": "32",
+        "name": "WEIDEL Anna",
+        "nat": "GER",
+        "score": "40",
+        "ibu_id": "BTGER22505199601"
+      },
+      {
+        "rank": "33",
+        "name": "JISLOVA Jessica",
+        "nat": "CZE",
+        "score": "39",
+        "ibu_id": "BTCZE22807199401"
+      },
+      {
+        "rank": "34",
+        "name": "BENDIKA Baiba",
+        "nat": "LAT",
+        "score": "39",
+        "ibu_id": "BTLAT22706199101"
+      },
+      {
+        "rank": "35",
         "name": "MINKKINEN Suvi",
         "nat": "FIN",
         "score": "36",
         "ibu_id": "BTFIN20812199401"
       },
       {
-        "rank": "28",
-        "name": "VOBORNIKOVA Tereza",
-        "nat": "CZE",
+        "rank": "36",
+        "name": "METTLER Lydia",
+        "nat": "SUI",
         "score": "34",
-        "ibu_id": "BTCZE23105200001"
+        "ibu_id": "BTSUI22312199601"
       },
       {
-        "rank": "29",
-        "name": "ANDEXER Anna",
-        "nat": "AUT",
-        "score": "32",
-        "ibu_id": "BTAUT22601200301"
-      },
-      {
-        "rank": "30",
+        "rank": "37",
         "name": "HRISTOVA Lora",
         "nat": "BUL",
         "score": "32",
         "ibu_id": "BTBUL22304200301"
       },
       {
-        "rank": "31",
-        "name": "ZDOUC Dunja",
-        "nat": "AUT",
-        "score": "32",
-        "ibu_id": "BTAUT20301199401"
-      },
-      {
-        "rank": "32",
+        "rank": "38",
         "name": "CHARVATOVA Lucie",
         "nat": "CZE",
         "score": "31",
         "ibu_id": "BTCZE20102199301"
       },
       {
-        "rank": "33",
+        "rank": "39",
         "name": "DIMITROVA Valentina",
         "nat": "BUL",
-        "score": "29",
+        "score": "31",
         "ibu_id": "BTBUL23008200301"
       },
       {
-        "rank": "34",
-        "name": "WEIDEL Anna",
-        "nat": "GER",
+        "rank": "40",
+        "name": "SKOTTHEIM Johanna",
+        "nat": "SWE",
         "score": "28",
-        "ibu_id": "BTGER22505199601"
+        "ibu_id": "BTSWE22905199401"
       },
       {
-        "rank": "35",
-        "name": "METTLER Lydia",
+        "rank": "41",
+        "name": "MEIER Lea",
         "nat": "SUI",
         "score": "27",
-        "ibu_id": "BTSUI22312199601"
+        "ibu_id": "BTSUI20203200101"
       },
       {
-        "rank": "36",
-        "name": "FICHTNER Marlene",
-        "nat": "GER",
-        "score": "27",
-        "ibu_id": "BTGER21603200301"
-      },
-      {
-        "rank": "37",
-        "name": "JISLOVA Jessica",
-        "nat": "CZE",
-        "score": "26",
-        "ibu_id": "BTCZE22807199401"
-      },
-      {
-        "rank": "38",
+        "rank": "42",
         "name": "IRWIN Deedra",
         "nat": "USA",
         "score": "25",
         "ibu_id": "BTUSA22705199201"
       },
       {
-        "rank": "39",
+        "rank": "43",
+        "name": "KLEMENCIC Polona",
+        "nat": "SLO",
+        "score": "25",
+        "ibu_id": "BTSLO21604199701"
+      },
+      {
+        "rank": "44",
+        "name": "NORDQVIST Johanna",
+        "nat": "SWE",
+        "score": "25",
+        "ibu_id": "BTSWE20109200001"
+      },
+      {
+        "rank": "45",
+        "name": "LEHTONEN Venla",
+        "nat": "FIN",
+        "score": "24",
+        "ibu_id": "BTFIN21003199501"
+      },
+      {
+        "rank": "46",
         "name": "MERKUSHYNA Oleksandra",
         "nat": "UKR",
         "score": "23",
         "ibu_id": "BTUKR21401200501"
       },
       {
-        "rank": "40",
+        "rank": "47",
         "name": "GANDLER Anna",
         "nat": "AUT",
         "score": "22",
         "ibu_id": "BTAUT20501200101"
       },
       {
-        "rank": "41",
+        "rank": "48",
         "name": "JUPPE Anna",
         "nat": "AUT",
         "score": "22",
         "ibu_id": "BTAUT21409199901"
       },
       {
-        "rank": "42",
-        "name": "NORDQVIST Johanna",
-        "nat": "SWE",
+        "rank": "49",
+        "name": "BOUVARD Eve",
+        "nat": "BEL",
+        "score": "22",
+        "ibu_id": "BTFRA21808199901"
+      },
+      {
+        "rank": "50",
+        "name": "SLETTEMARK Ukaleq Astri",
+        "nat": "GRL",
         "score": "21",
-        "ibu_id": "BTSWE20109200001"
+        "ibu_id": "BTGRL20909200101"
       },
       {
-        "rank": "43",
-        "name": "BASERGA Amy",
-        "nat": "SUI",
-        "score": "19",
-        "ibu_id": "BTSUI22909200001"
+        "rank": "51",
+        "name": "COMOLA Samuela",
+        "nat": "ITA",
+        "score": "21",
+        "ibu_id": "BTITA23004199801"
       },
       {
-        "rank": "44",
+        "rank": "52",
         "name": "KINK Julia",
         "nat": "GER",
         "score": "19",
         "ibu_id": "BTGER12601200401"
       },
       {
-        "rank": "45",
-        "name": "LEHTONEN Venla",
-        "nat": "FIN",
-        "score": "18",
-        "ibu_id": "BTFIN21003199501"
-      },
-      {
-        "rank": "46",
+        "rank": "53",
         "name": "SKAR Siri",
         "nat": "NOR",
         "score": "17",
         "ibu_id": "BTNOR22611200301"
       },
       {
-        "rank": "47",
-        "name": "BOUVARD Eve",
-        "nat": "BEL",
-        "score": "17",
-        "ibu_id": "BTFRA21808199901"
-      },
-      {
-        "rank": "48",
+        "rank": "54",
         "name": "BOTET Paula",
         "nat": "FRA",
         "score": "17",
         "ibu_id": "BTFRA21912200001"
       },
       {
-        "rank": "49",
-        "name": "BENDIKA Baiba",
-        "nat": "LAT",
-        "score": "15",
-        "ibu_id": "BTLAT22706199101"
-      },
-      {
-        "rank": "50",
+        "rank": "55",
         "name": "TRABUCCHI Martina",
         "nat": "ITA",
         "score": "14",
         "ibu_id": "BTITA20607200201"
       },
       {
-        "rank": "51",
-        "name": "SLETTEMARK Ukaleq Astri",
-        "nat": "GRL",
-        "score": "12",
-        "ibu_id": "BTGRL20909200101"
-      },
-      {
-        "rank": "52",
-        "name": "SKOTTHEIM Johanna",
-        "nat": "SWE",
-        "score": "11",
-        "ibu_id": "BTSWE22905199401"
-      },
-      {
-        "rank": "53",
+        "rank": "56",
         "name": "DE BESCHE Anne",
         "nat": "DEN",
-        "score": "11",
+        "score": "14",
         "ibu_id": "BTNOR22705200001"
       },
       {
-        "rank": "54",
-        "name": "COMOLA Samuela",
-        "nat": "ITA",
-        "score": "10",
-        "ibu_id": "BTITA23004199801"
+        "rank": "57",
+        "name": "KUELM Susan",
+        "nat": "EST",
+        "score": "12",
+        "ibu_id": "BTEST21308199601"
       },
       {
-        "rank": "55",
+        "rank": "58",
         "name": "REPINC Lena",
         "nat": "SLO",
         "score": "9",
         "ibu_id": "BTSLO20804200301"
       },
       {
-        "rank": "56",
+        "rank": "59",
         "name": "SIDOROWICZ Natalia",
         "nat": "POL",
         "score": "9",
         "ibu_id": "BTPOL20909199801"
       },
       {
-        "rank": "57",
-        "name": "MEIER Lea",
-        "nat": "SUI",
-        "score": "9",
-        "ibu_id": "BTSUI20203200101"
-      },
-      {
-        "rank": "58",
-        "name": "KLEMENCIC Polona",
-        "nat": "SLO",
-        "score": "6",
-        "ibu_id": "BTSLO21604199701"
-      },
-      {
-        "rank": "59",
+        "rank": "60",
         "name": "STEINER Tamara",
         "nat": "AUT",
         "score": "6",
         "ibu_id": "BTAUT22505199701"
       },
       {
-        "rank": "60",
+        "rank": "61",
         "name": "TODOROVA Milena",
         "nat": "BUL",
         "score": "5",
         "ibu_id": "BTBUL21801199801"
       },
       {
-        "rank": "61",
+        "rank": "62",
         "name": "LIE Lotte",
         "nat": "BEL",
         "score": "4",
         "ibu_id": "BTNOR20609199501"
-      },
-      {
-        "rank": "62",
-        "name": "KUELM Susan",
-        "nat": "EST",
-        "score": "4",
-        "ibu_id": "BTEST21308199601"
       },
       {
         "rank": "63",
@@ -938,7 +938,7 @@
         "rank": "64",
         "name": "ERMITS Regina",
         "nat": "EST",
-        "score": "2",
+        "score": "3",
         "ibu_id": "BTEST23101199601"
       },
       {
