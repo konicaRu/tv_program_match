@@ -1,40 +1,7 @@
 {
   "source": "match_guide",
-  "fetched_at": "2026-12-07T15:08:27Z",
+  "fetched_at": "2026-12-08T04:59:47Z",
   "broadcasts": [
-    {
-      "broadcast_id": "match-arena-1796632200",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон. Альфа-Банк Кубок России. Смешанная эстафета. Трансляция из Ханты-Мансийска",
-      "type": "unknown",
-      "start_utc": "2026-12-07T08:30:00Z",
-      "end_utc": "2026-12-07T10:05:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-07"
-    },
-    {
-      "broadcast_id": "match-strana-1796660100",
-      "platform": "MATCH",
-      "channel": "Матч Страна",
-      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Женщины. Трансляция из Ханты-Мансийска",
-      "type": "unknown",
-      "start_utc": "2026-12-07T16:15:00Z",
-      "end_utc": "2026-12-07T17:45:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-07"
-    },
-    {
-      "broadcast_id": "match-arena-1796670000",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон. Альфа-Банк Кубок России. Смешанная эстафета. Трансляция из Ханты-Мансийска",
-      "type": "unknown",
-      "start_utc": "2026-12-07T19:00:00Z",
-      "end_utc": "2026-12-07T20:35:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-07"
-    },
     {
       "broadcast_id": "match-arena-1796717400",
       "platform": "MATCH",
@@ -45,17 +12,6 @@
       "end_utc": "2026-12-08T09:35:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-08"
-    },
-    {
-      "broadcast_id": "match-strana-1796746500",
-      "platform": "MATCH",
-      "channel": "Матч Страна",
-      "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Мужчины. Трансляция из Ханты-Мансийска",
-      "type": "unknown",
-      "start_utc": "2026-12-08T16:15:00Z",
-      "end_utc": "2026-12-08T17:30:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-08"
     },
     {
       "broadcast_id": "match-arena-1796775000",
@@ -339,18 +295,18 @@
       "title": "Биатлон. Альфа-Банк Кубок России. Одиночная смешанная эстафета. Трансляция из Уфы",
       "type": "replay",
       "start_utc": "2026-12-13T12:25:00Z",
-      "end_utc": "2026-12-13T13:35:00Z",
+      "end_utc": "2026-12-13T13:30:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-13"
     },
     {
-      "broadcast_id": "match-strana-1797168900",
+      "broadcast_id": "match-strana-1797168600",
       "platform": "MATCH",
       "channel": "Матч Страна",
       "title": "Биатлон с Дмитрием Губерниевым",
       "type": "replay",
-      "start_utc": "2026-12-13T13:35:00Z",
-      "end_utc": "2026-12-13T14:10:00Z",
+      "start_utc": "2026-12-13T13:30:00Z",
+      "end_utc": "2026-12-13T14:05:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-13"
     }
