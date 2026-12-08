@@ -1,8 +1,10 @@
 {
-  "checked_at": "2026-12-08T04:59:47Z",
-  "last_success": "2026-12-08T04:59:47Z",
-  "stale": false,
-  "errors": {},
+  "checked_at": "2026-12-08T15:27:00Z",
+  "last_success": "2026-12-08T15:27:00Z",
+  "stale": true,
+  "errors": {
+    "https://matchtv.ru/biathlon/live?date=14-12-2026": "The read operation timed out"
+  },
   "unpublished": [
     "https://matchtv.ru/tvguide/matchtv?date=2026-12-14",
     "https://matchtv.ru/tvguide/strana?date=2026-12-14",
@@ -12,27 +14,29 @@
   ],
   "sources": {
     "match_guide": {
-      "last_success": "2026-12-08T04:59:47Z",
+      "last_success": "2026-12-08T15:27:00Z",
       "stale": false,
       "errors": {}
     },
     "match_live": {
       "last_success": "2026-12-08T04:59:47Z",
-      "stale": false,
-      "errors": {}
+      "stale": true,
+      "errors": {
+        "https://matchtv.ru/biathlon/live?date=14-12-2026": "The read operation timed out"
+      }
     },
     "match_telegram": {
-      "last_success": "2026-12-08T04:59:47Z",
+      "last_success": "2026-12-08T15:27:00Z",
       "stale": false,
       "errors": {}
     },
     "okko_telegram": {
-      "last_success": "2026-12-08T04:59:47Z",
+      "last_success": "2026-12-08T15:27:00Z",
       "stale": false,
       "errors": {}
     },
     "okko_sport": {
-      "last_success": "2026-12-08T04:59:47Z",
+      "last_success": "2026-12-08T15:27:00Z",
       "stale": false,
       "errors": {}
     }

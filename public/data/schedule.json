@@ -1,9 +1,9 @@
 {
   "schedule_version": 1,
-  "generated_at": "2026-12-08T04:59:47Z",
+  "generated_at": "2026-12-08T15:27:00Z",
   "events": [
     {
-      "event_id": "alfa-bank-kubok-rossii-sprint-women-2026-12-08",
+      "event_id": "alfa-bank-kubok-rossii-sprint-women-2026-12-09",
       "kind": "race",
       "title": "Альфа-Банк Кубок России. Спринт",
       "competition": "Альфа-Банк Кубок России",
@@ -11,18 +11,6 @@
       "gender": "women",
       "category": "russian",
       "broadcasts": [
-        {
-          "broadcast_id": "match-arena-1796717400",
-          "platform": "MATCH",
-          "channel": "Матч Арена",
-          "title": "Биатлон. Альфа-Банк Кубок России. Спринт. Женщины. Трансляция из Ханты-Мансийска",
-          "type": "unknown",
-          "start_utc": "2026-12-08T08:10:00Z",
-          "end_utc": "2026-12-08T09:35:00Z",
-          "url": null,
-          "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-08",
-          "verified_at": "2026-12-08T04:59:47Z"
-        },
         {
           "broadcast_id": "match-arena-1796775000",
           "platform": "MATCH",
@@ -33,7 +21,7 @@
           "end_utc": "2026-12-09T01:30:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-08",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     },
@@ -56,7 +44,7 @@
           "end_utc": "2026-12-09T10:30:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-09",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1796853900",
@@ -68,7 +56,7 @@
           "end_utc": "2026-12-09T23:25:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-09",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-matchtv-1797062400",
@@ -80,7 +68,7 @@
           "end_utc": "2026-12-12T10:00:00Z",
           "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2391941_translation_Alfa_Bank_Kubok_Rossii_Sprint_Muzhchiny",
           "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797062400",
@@ -92,7 +80,7 @@
           "end_utc": "2026-12-12T10:00:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797092100",
@@ -104,7 +92,7 @@
           "end_utc": "2026-12-12T18:15:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797119400",
@@ -116,7 +104,7 @@
           "end_utc": "2026-12-13T02:00:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797134100",
@@ -128,7 +116,7 @@
           "end_utc": "2026-12-13T05:20:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     },
@@ -151,7 +139,7 @@
           "end_utc": "2026-12-11T07:05:00Z",
           "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2391830_translation_Alfa_Bank_Kubok_Rossii_Individualnaja_gonka_Zhenshhiny",
           "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1796965500",
@@ -163,7 +151,7 @@
           "end_utc": "2026-12-11T07:05:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1796998200",
@@ -175,7 +163,7 @@
           "end_utc": "2026-12-11T16:10:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797026100",
@@ -187,7 +175,7 @@
           "end_utc": "2026-12-12T00:05:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797044400",
@@ -199,7 +187,7 @@
           "end_utc": "2026-12-12T04:10:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     },
@@ -222,7 +210,7 @@
           "end_utc": "2026-12-11T10:15:00Z",
           "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2391833_translation_Alfa_Bank_Kubok_Rossii_Individualnaja_gonka_Muzhchiny",
           "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797005700",
@@ -234,7 +222,7 @@
           "end_utc": "2026-12-11T18:30:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797033900",
@@ -246,7 +234,7 @@
           "end_utc": "2026-12-12T02:30:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-11",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797048600",
@@ -258,7 +246,7 @@
           "end_utc": "2026-12-12T05:30:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     },
@@ -281,7 +269,7 @@
           "end_utc": "2026-12-12T07:15:00Z",
           "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2391935_translation_Alfa_Bank_Kubok_Rossii_Sprint_Zhenshhiny",
           "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797053400",
@@ -293,7 +281,7 @@
           "end_utc": "2026-12-12T07:15:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797077400",
@@ -305,7 +293,7 @@
           "end_utc": "2026-12-12T13:55:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797112500",
@@ -317,7 +305,7 @@
           "end_utc": "2026-12-12T23:50:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-12",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797130800",
@@ -329,7 +317,7 @@
           "end_utc": "2026-12-13T03:55:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     },
@@ -352,7 +340,7 @@
           "end_utc": "2026-12-13T07:45:00Z",
           "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2392007_translation_Alfa_Bank_Kubok_Rossii_Odinochnaja_smeshannaja_estafeta",
           "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-arena-1797143700",
@@ -364,7 +352,7 @@
           "end_utc": "2026-12-13T07:55:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797164700",
@@ -376,7 +364,7 @@
           "end_utc": "2026-12-13T13:30:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     },
@@ -399,7 +387,7 @@
           "end_utc": "2026-12-13T08:25:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         },
         {
           "broadcast_id": "match-strana-1797168600",
@@ -411,7 +399,7 @@
           "end_utc": "2026-12-13T14:05:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-13",
-          "verified_at": "2026-12-08T04:59:47Z"
+          "verified_at": "2026-12-08T15:27:00Z"
         }
       ]
     }
