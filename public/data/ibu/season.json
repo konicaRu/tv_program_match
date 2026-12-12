@@ -208,9 +208,9 @@
           "gender": "women",
           "km": "10",
           "start_utc": "2026-12-12T11:15:00Z",
-          "state": "startlist",
+          "state": "results",
           "has_startlist": true,
-          "has_results": false,
+          "has_results": true,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP03SWPU"
         },
         {
@@ -220,9 +220,9 @@
           "gender": "men",
           "km": "12.5",
           "start_utc": "2026-12-12T13:45:00Z",
-          "state": "startlist",
+          "state": "results",
           "has_startlist": true,
-          "has_results": false,
+          "has_results": true,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP03SMPU"
         },
         {
