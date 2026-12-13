@@ -1,32 +1,38 @@
 {
-  "checked_at": "2026-12-13T06:24:46Z",
-  "last_success": "2026-12-13T06:24:46Z",
-  "stale": false,
-  "errors": {},
+  "checked_at": "2026-12-13T19:00:26Z",
+  "last_success": "2026-12-13T19:00:26Z",
+  "stale": true,
+  "errors": {
+    "https://matchtv.ru/tvguide/premier?date=2026-12-17": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+    "https://matchtv.ru/tvguide/matchtv?date=2026-12-18": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
   "unpublished": [],
   "sources": {
     "match_guide": {
       "last_success": "2026-12-13T06:24:46Z",
-      "stale": false,
-      "errors": {}
+      "stale": true,
+      "errors": {
+        "https://matchtv.ru/tvguide/premier?date=2026-12-17": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+        "https://matchtv.ru/tvguide/matchtv?date=2026-12-18": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+      }
     },
     "match_live": {
-      "last_success": "2026-12-13T06:24:46Z",
+      "last_success": "2026-12-13T19:00:26Z",
       "stale": false,
       "errors": {}
     },
     "match_telegram": {
-      "last_success": "2026-12-13T06:24:46Z",
+      "last_success": "2026-12-13T19:00:26Z",
       "stale": false,
       "errors": {}
     },
     "okko_telegram": {
-      "last_success": "2026-12-13T06:24:46Z",
+      "last_success": "2026-12-13T19:00:26Z",
       "stale": false,
       "errors": {}
     },
     "okko_sport": {
-      "last_success": "2026-12-13T06:24:46Z",
+      "last_success": "2026-12-13T19:00:26Z",
       "stale": false,
       "errors": {}
     }
