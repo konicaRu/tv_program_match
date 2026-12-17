@@ -1,5 +1,18 @@
 {
   "last_success": "2026-12-13T19:00:26Z",
-  "stale": false,
-  "errors": {}
+  "stale": true,
+  "errors": {
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP01&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP02&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP03&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP05&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP06&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP07&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCH__&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP08&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP09&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/Competitions?EventId=BT2627SWRLCP10&Language=EN": "Календарь IBU не показывает гонки этого этапа",
+    "https://bw.biathlonresults.com/modules/sportapi/api/CupResults?CupId=BT2627SWRLCP__SMTS&Language=EN": "HTTP Error 500: Internal Server Error",
+    "https://bw.biathlonresults.com/modules/sportapi/api/CupResults?CupId=BT2627SWRLCP__SWTS&Language=EN": "HTTP Error 500: Internal Server Error"
+  }
 }
