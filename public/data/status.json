@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-17T20:33:20Z",
-  "last_success": "2026-12-17T20:33:20Z",
+  "checked_at": "2026-12-18T10:29:48Z",
+  "last_success": "2026-12-18T10:29:48Z",
   "stale": false,
   "errors": {},
   "unpublished": [
@@ -18,31 +18,36 @@
     "https://matchtv.ru/tvguide/strana?date=2026-12-23",
     "https://matchtv.ru/tvguide/arena?date=2026-12-23",
     "https://matchtv.ru/tvguide/igra?date=2026-12-23",
-    "https://matchtv.ru/tvguide/premier?date=2026-12-23"
+    "https://matchtv.ru/tvguide/premier?date=2026-12-23",
+    "https://matchtv.ru/tvguide/matchtv?date=2026-12-24",
+    "https://matchtv.ru/tvguide/strana?date=2026-12-24",
+    "https://matchtv.ru/tvguide/arena?date=2026-12-24",
+    "https://matchtv.ru/tvguide/igra?date=2026-12-24",
+    "https://matchtv.ru/tvguide/premier?date=2026-12-24"
   ],
   "sources": {
     "match_guide": {
-      "last_success": "2026-12-17T20:33:20Z",
+      "last_success": "2026-12-18T10:29:48Z",
       "stale": false,
       "errors": {}
     },
     "match_live": {
-      "last_success": "2026-12-17T20:33:20Z",
+      "last_success": "2026-12-18T10:29:48Z",
       "stale": false,
       "errors": {}
     },
     "match_telegram": {
-      "last_success": "2026-12-17T20:33:20Z",
+      "last_success": "2026-12-18T10:29:48Z",
       "stale": false,
       "errors": {}
     },
     "okko_telegram": {
-      "last_success": "2026-12-17T20:33:20Z",
+      "last_success": "2026-12-18T10:29:48Z",
       "stale": false,
       "errors": {}
     },
     "okko_sport": {
-      "last_success": "2026-12-17T20:33:20Z",
+      "last_success": "2026-12-18T10:29:48Z",
       "stale": false,
       "errors": {}
     }
