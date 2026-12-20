@@ -1,48 +1,26 @@
 {
   "source": "match_live",
-  "fetched_at": "2026-12-19T09:59:16Z",
+  "fetched_at": "2026-12-20T10:04:26Z",
   "broadcasts": [
     {
-      "broadcast_id": "match-matchtv-1797657630",
-      "platform": "MATCH",
-      "channel": "МАТЧ ТВ",
-      "title": "Биатлон. Альфа-Банк Кубок России. Гонка преследования. Мужчины",
-      "type": "unknown",
-      "start_utc": "2026-12-19T05:20:30Z",
-      "end_utc": "2026-12-19T06:51:06Z",
-      "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2394963_translation_Alfa_Bank_Kubok_Rossii_Gonka_presledovanija_Muzhchiny",
-      "source_url": "https://matchtv.ru/biathlon/live?date=19-12-2026"
-    },
-    {
-      "broadcast_id": "match-matchtv-1797667811",
-      "platform": "MATCH",
-      "channel": "МАТЧ ТВ",
-      "title": "Биатлон. Альфа-Банк Кубок России. Гонка преследования. Женщины",
-      "type": "unknown",
-      "start_utc": "2026-12-19T08:10:11Z",
-      "end_utc": "2026-12-19T09:21:05Z",
-      "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2395000_translation_Alfa_Bank_Kubok_Rossii_Gonka_presledovanija_Zhenshhiny",
-      "source_url": "https://matchtv.ru/biathlon/live?date=19-12-2026"
-    },
-    {
-      "broadcast_id": "match-matchtv-1797746100",
+      "broadcast_id": "match-matchtv-1797745814",
       "platform": "MATCH",
       "channel": "МАТЧ ТВ",
       "title": "Биатлон. Альфа-Банк Кубок России. Масс-старт. Мужчины",
       "type": "unknown",
-      "start_utc": "2026-12-20T05:55:00Z",
-      "end_utc": "2026-12-20T06:55:00Z",
+      "start_utc": "2026-12-20T05:50:14Z",
+      "end_utc": "2026-12-20T06:58:40Z",
       "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2395074_translation_Alfa_Bank_Kubok_Rossii_Mass_start_Muzhchiny",
       "source_url": "https://matchtv.ru/biathlon/live?date=20-12-2026"
     },
     {
-      "broadcast_id": "match-matchtv-1797753600",
+      "broadcast_id": "match-matchtv-1797753398",
       "platform": "MATCH",
       "channel": "МАТЧ ТВ",
       "title": "Биатлон. Альфа-Банк Кубок России. Масс-старт. Женщины",
       "type": "unknown",
-      "start_utc": "2026-12-20T08:00:00Z",
-      "end_utc": "2026-12-20T08:55:00Z",
+      "start_utc": "2026-12-20T07:56:38Z",
+      "end_utc": "2026-12-20T09:12:23Z",
       "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2395079_translation_Alfa_Bank_Kubok_Rossii_Mass_start_Zhenshhiny",
       "source_url": "https://matchtv.ru/biathlon/live?date=20-12-2026"
     },
