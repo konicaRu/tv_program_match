@@ -1,17 +1,5 @@
 {
   "source": "match_live",
-  "fetched_at": "2026-12-22T11:29:03Z",
-  "broadcasts": [
-    {
-      "broadcast_id": "match-matchtv-1797936011",
-      "platform": "MATCH",
-      "channel": "МАТЧ ТВ",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета",
-      "type": "unknown",
-      "start_utc": "2026-12-22T10:40:11Z",
-      "end_utc": "2026-12-23T12:30:00Z",
-      "url": "https://matchtv.ru/biathlon/matchtvvideo_NI2396922_translation_Kubok_Mezhdunarodnoj_Ligi_Odinochnaja_smeshannaja_estafeta",
-      "source_url": "https://matchtv.ru/biathlon/live?date=22-12-2026"
-    }
-  ]
+  "fetched_at": "2026-12-22T21:26:08Z",
+  "broadcasts": []
 }
