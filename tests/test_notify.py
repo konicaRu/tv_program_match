@@ -1,10 +1,11 @@
 from datetime import datetime, timedelta, timezone
 import unittest
+from unittest import mock
 
 import json
 from pathlib import Path
 
-from collectors.notify import ensure_private, plan_messages, send_all
+from collectors.notify import ensure_private, is_quiet, plan_messages, send, send_all
 
 
 MSK = timezone(timedelta(hours=3))
@@ -41,31 +42,31 @@ SCHEDULE = {"events": [
 
 
 class DigestTests(unittest.TestCase):
-    def test_nothing_before_nine(self):
-        messages, state = plan_messages(SCHEDULE, {}, at("2026-11-28 08:55"))
+    def test_nothing_before_ten(self):
+        messages, state = plan_messages(SCHEDULE, {}, at("2026-11-28 09:55"))
         self.assertEqual((messages, state), ([], {}))
 
     def test_morning_digest_lists_the_rest_of_the_day_once(self):
-        messages, state = plan_messages(SCHEDULE, {}, at("2026-11-28 09:05"))
+        messages, state = plan_messages(SCHEDULE, {}, at("2026-11-28 10:05"))
         self.assertEqual(len(messages), 1)
         digest = messages[0]
         self.assertTrue(digest.startswith("📺 Биатлон сегодня, суббота, 28 ноября"))
         self.assertIn("15:10 — Одиночная смешанная эстафета · Кубок мира — Okko", digest)
         self.assertIn("20:50 — Спринт · Мужчины · Кубок Содружества — Матч Страна (повтор)", digest)
         self.assertNotIn("07:45", digest)
-        again, _ = plan_messages(SCHEDULE, state, at("2026-11-28 09:15"))
+        again, _ = plan_messages(SCHEDULE, state, at("2026-11-28 10:15"))
         self.assertEqual(again, [])
 
     def test_a_day_without_airings_sends_no_digest(self):
         empty = {"events": [], "unmatched": []}
-        messages, state = plan_messages(empty, {}, at("2026-11-30 09:05"))
+        messages, state = plan_messages(empty, {}, at("2026-11-30 10:05"))
         self.assertEqual(messages, [])
         self.assertEqual(state["digest"], "2026-11-30")
 
 
 class ReminderTests(unittest.TestCase):
     def setUp(self):
-        _, self.state = plan_messages(SCHEDULE, {}, at("2026-11-28 09:05"))
+        _, self.state = plan_messages(SCHEDULE, {}, at("2026-11-28 10:05"))
 
     def test_reminds_about_45_minutes_before_and_only_once(self):
         early, state = plan_messages(SCHEDULE, self.state, at("2026-11-28 14:20"))
@@ -87,9 +88,10 @@ class ReminderTests(unittest.TestCase):
         self.assertEqual([text for text in messages if text.startswith("⏰")], [])
 
     def test_simultaneous_channels_share_one_reminder(self):
-        _, state = plan_messages(SCHEDULE, {}, at("2026-11-29 09:00"))
-        messages, _ = plan_messages(SCHEDULE, state, at("2026-11-29 09:10"))
-        self.assertEqual(messages, ["⏰ Через 35 мин, в 09:45 МСК\nБиатлон с Дмитрием Губерниевым\nМатч ТВ, Матч Арена"])
+        show = {"events": [event("Биатлон с Дмитрием Губерниевым", broadcast("2026-11-29 10:40"),
+                                 broadcast("2026-11-29 10:40", "Матч Арена"), discipline=None, gender=None, kind="show")]}
+        messages, _ = plan_messages(show, {"digest": "2026-11-29"}, at("2026-11-29 10:05"))
+        self.assertEqual(messages, ["⏰ Через 35 мин, в 10:40 МСК\nБиатлон с Дмитрием Губерниевым\nМатч ТВ, Матч Арена"])
 
     def test_old_reminders_are_forgotten(self):
         _, state = plan_messages(SCHEDULE, self.state, at("2026-11-28 14:30"))
@@ -107,7 +109,7 @@ WEEK = {"events": [
 
 class WeeklyTests(unittest.TestCase):
     def test_tuesday_lists_the_week_by_competition_with_where_to_watch(self):
-        messages, state = plan_messages(WEEK, {}, at("2026-12-01 09:05"), SEASON)
+        messages, state = plan_messages(WEEK, {}, at("2026-12-01 10:05"), SEASON)
         weekly = messages[0]
         self.assertTrue(weekly.startswith("🏁 Биатлон на этой неделе, 1–6 декабря (МСК)"))
         self.assertIn("Кубок мира · Hochfilzen (AUT)", weekly)
@@ -120,13 +122,13 @@ class WeeklyTests(unittest.TestCase):
         self.assertEqual([text for text in again if text.startswith("🏁")], [])
 
     def test_only_on_tuesday(self):
-        messages, _ = plan_messages(WEEK, {}, at("2026-12-02 09:05"), SEASON)
+        messages, _ = plan_messages(WEEK, {}, at("2026-12-02 10:05"), SEASON)
         self.assertEqual([text for text in messages if text.startswith("🏁")], [])
 
 
 class EveTests(unittest.TestCase):
     def test_tomorrow_at_seven_pm_once(self):
-        _, state = plan_messages(WEEK, {}, at("2026-12-04 09:05"), SEASON)
+        _, state = plan_messages(WEEK, {}, at("2026-12-04 10:05"), SEASON)
         before, state = plan_messages(WEEK, state, at("2026-12-04 18:55"), SEASON)
         self.assertEqual([text for text in before if text.startswith("🗓")], [])
         messages, state = plan_messages(WEEK, state, at("2026-12-04 19:05"), SEASON)
@@ -140,9 +142,27 @@ class EveTests(unittest.TestCase):
         self.assertEqual(again, [])
 
     def test_no_message_when_tomorrow_is_empty(self):
-        _, state = plan_messages(WEEK, {}, at("2026-12-06 09:05"), SEASON)
+        _, state = plan_messages(WEEK, {}, at("2026-12-06 10:05"), SEASON)
         messages, _ = plan_messages(WEEK, state, at("2026-12-06 19:05"), SEASON)
         self.assertEqual([text for text in messages if text.startswith("🗓")], [])
+
+
+class QuietHoursTests(unittest.TestCase):
+    def test_messages_go_out_only_from_ten_to_twenty_one(self):
+        quiet = {"00:30": True, "09:59": True, "10:00": False, "20:59": False, "21:00": True, "23:59": True}
+        for clock, expected in quiet.items():
+            with self.subTest(clock=clock):
+                self.assertEqual(is_quiet(at(f"2026-12-23 {clock}")), expected)
+
+    def test_a_late_evening_run_sends_nothing_and_remembers_nothing(self):
+        self.assertEqual(plan_messages(WEEK, {}, at("2026-12-04 23:03"), SEASON), ([], {}))
+
+    def test_send_itself_refuses_at_night_unless_the_user_asked(self):
+        with mock.patch("collectors.notify.telegram") as call, mock.patch("collectors.notify.is_quiet", return_value=True):
+            send("token", "1", "сбой")
+            call.assert_not_called()
+            send("token", "1", "проверка", asked=True)
+            call.assert_called_once()
 
 
 class SendAllTests(unittest.TestCase):

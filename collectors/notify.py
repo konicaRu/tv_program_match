@@ -1,11 +1,12 @@
 """Telegram reminders about biathlon airings, sent only to the user's private chat with the bot.
 
-- Tuesday 09:00: the week's races by competition, with where to watch them (World Cup races
+- Tuesday 10:00: the week's races by competition, with where to watch them (World Cup races
   come from the IBU calendar, as Okko posts a stage's schedule only mid-week).
-- 09:00: the day's airings.  19:00: tomorrow's airings.
+- 10:00: the day's airings.  19:00: tomorrow's airings.
 - About 40 minutes before each first showing: a reminder.
 
-Nothing is sent before 09:00 Moscow time, and airings that start before 09:00 get no reminder.
+Nothing is sent before 10:00 or from 21:00 Moscow time, whenever GitHub starts the run: `send` itself
+refuses. Airings that start before 10:00 get no reminder.
 Replays appear in the digests but get no reminder. Only airings are mentioned, never results.
 The bot token and chat id come from the TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID secrets.
 """
@@ -21,7 +22,8 @@ from urllib.request import urlopen
 
 
 MOSCOW = timezone(timedelta(hours=3))
-QUIET_UNTIL = time(9, 0)
+QUIET_UNTIL = time(10, 0)
+QUIET_FROM = time(21, 0)
 EVE_AT = time(19, 0)
 WEEKLY_ON = 1  # Tuesday
 LEAD = timedelta(minutes=45)
@@ -30,6 +32,12 @@ GENDERS = {"men": "Мужчины", "women": "Женщины"}
 WEEKDAYS = "понедельник вторник среда четверг пятница суббота воскресенье".split()
 SHORT_WEEKDAYS = "пн вт ср чт пт сб вс".split()
 MONTHS = "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split()
+
+
+def is_quiet(now: datetime | None = None) -> bool:
+    """The user gets no messages before 10:00 or from 21:00 Moscow time."""
+    moment = (now or datetime.now(timezone.utc)).astimezone(MOSCOW).time()
+    return not QUIET_UNTIL <= moment < QUIET_FROM
 
 
 def headline(event: dict) -> str:
@@ -129,7 +137,7 @@ def weekly(schedule: dict, season: dict | None, now: datetime) -> str | None:
 def plan_messages(schedule: dict, state: dict, now: datetime, season: dict | None = None) -> tuple[list[str], dict]:
     """Messages to send now and the state to keep for the next run."""
     now = now.astimezone(MOSCOW)
-    if now.time() < QUIET_UNTIL:
+    if is_quiet(now):
         return [], state
     sent = {key: start for key, start in state.get("sent", {}).items()
             if datetime.fromisoformat(start) > now - timedelta(days=1)}
@@ -198,7 +206,11 @@ def ensure_private(token: str, chat_id: str, call=telegram) -> None:
                          "Ничего не отправлено. Запишите в секрет свой личный ID (например, от @userinfobot).")
 
 
-def send(token: str, chat_id: str, text: str) -> None:
+def send(token: str, chat_id: str, text: str, *, asked: bool = False) -> None:
+    """The one way out to Telegram. In quiet hours only a message the user just asked for goes out."""
+    if is_quiet() and not asked:
+        print("Тихие часы (21:00–10:00 МСК), сообщение не отправлено")
+        return
     telegram(token, "sendMessage", {"chat_id": chat_id, "text": text, "disable_web_page_preview": "true"})
 
 
@@ -227,8 +239,8 @@ def main() -> None:
         return
     ensure_private(token, chat_id)
     if args.test:
-        send(token, chat_id, "✅ Бот BIATHLON TV подключён. Во вторник в 09:00 — гонки недели, в 09:00 — эфиры дня, "
-                             f"в 19:00 — эфиры на завтра, примерно за 40 минут — напоминание.\n{APP_URL}")
+        send(token, chat_id, "✅ Бот BIATHLON TV подключён. Во вторник в 10:00 — гонки недели, в 10:00 — эфиры дня, "
+                             f"в 19:00 — эфиры на завтра, примерно за 40 минут — напоминание. С 21:00 до 10:00 молчу.\n{APP_URL}", asked=True)
         print("Проверочное сообщение отправлено")
         return
 

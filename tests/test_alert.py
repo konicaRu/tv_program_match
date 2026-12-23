@@ -1,7 +1,11 @@
 from datetime import datetime, timezone
+import json
+from pathlib import Path
+import tempfile
 import unittest
+from unittest import mock
 
-from collectors.alert import explain_error, missing_races, plan_source_alerts, plan_workflow_alert
+from collectors.alert import explain_error, main, missing_races, plan_source_alerts, plan_workflow_alert
 
 
 def status(checked_at="2026-11-27T04:15:00Z", **stale):
@@ -28,6 +32,35 @@ def sources(before, after, **extra):
     args.update(extra)
     return plan_source_alerts(before, after, args["ibu_before"], args["ibu_after"],
                               args["schedule_before"], args["schedule_after"], args["season"])
+
+
+class NightFailureTests(unittest.TestCase):
+    def check(self, folder, state, quiet):
+        """One notify.yml run over the given source states; returns the messages it sent."""
+        data = Path(folder, "data")
+        data.mkdir(exist_ok=True)
+        (data / "status.json").write_text(json.dumps(state), encoding="utf-8")
+        with mock.patch("sys.argv", ["alert", "sources", "--seen", str(Path(folder, "seen")), "--data", str(data)]), \
+                mock.patch("collectors.alert.is_quiet", return_value=quiet), \
+                mock.patch("collectors.alert.deliver") as deliver:
+            main()
+        return [text for call in deliver.call_args_list for text in call.args[0]]
+
+    def test_a_night_failure_is_reported_in_the_morning_once(self):
+        with tempfile.TemporaryDirectory() as folder:
+            broken = status(match_guide="HTTP Error 502: Bad Gateway")
+            self.assertEqual(self.check(folder, status(), quiet=False), [])
+            self.assertEqual(self.check(folder, broken, quiet=True), [])
+            morning = self.check(folder, broken, quiet=False)
+            self.assertEqual(len(morning), 1)
+            self.assertIn("Сломался источник", morning[0])
+            self.assertEqual(self.check(folder, broken, quiet=False), [])
+
+    def test_a_failure_that_passed_overnight_is_not_reported(self):
+        with tempfile.TemporaryDirectory() as folder:
+            self.check(folder, status(), quiet=False)
+            self.check(folder, status(match_guide="HTTP Error 502: Bad Gateway"), quiet=True)
+            self.assertEqual(self.check(folder, status(), quiet=False), [])
 
 
 class SourceAlertTests(unittest.TestCase):

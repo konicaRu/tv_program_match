@@ -60,6 +60,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
+          # The issue marks the message as sent, so at night leave both to the next daytime run.
+          hour=$(TZ=Europe/Moscow date +%-H)
+          if [ "$hour" -lt 10 ] || [ "$hour" -ge 21 ]; then echo "Тихие часы, сообщим днём"; exit 0; fi
           title="СБР: на biathlon-results.ru появились соревнования"
           if [ -z "$(gh issue list --state open --search "$title in:title" --json number --jq '.[].number')" ]; then
             echo "created=true" >> "$GITHUB_OUTPUT"

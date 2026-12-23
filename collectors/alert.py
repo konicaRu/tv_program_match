@@ -2,14 +2,18 @@
 
 Two kinds of alerts, sent through the same bot and only to the user's private chat:
 
-- `sources`: after a collection run, compares the source states before and after it. A source
-  that just broke gets one message (what it is, what the error means, what the user sees in
+- `sources`: compares the source states with those at the previous daytime check, kept in the
+  `--seen` folder. A source that just broke gets one message (what it is, what the error means, what the user sees in
   the app, what to do); a source that works again gets a short "fixed" message. A World Cup
   race in the next two days that no source has an airing for is reported once.
 - `workflow`: a GitHub Actions run whose steps failed gets one message naming the step, what
   it does, what the failure means and where the log is. The collector's own "some sources
   failed" step is left to `sources`. For the reminders workflow, which runs every 10 minutes,
   only the first failure in a row is reported.
+
+Both run from notify.yml, not from the run that broke: GitHub often starts the collector at night.
+In quiet hours nothing is sent or remembered, so a night failure is reported in the morning, and
+one that has passed by then is not reported at all.
 
 Without the TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID secrets the messages are only printed.
 """
@@ -19,8 +23,9 @@ from datetime import datetime, timedelta
 import json
 import os
 from pathlib import Path
+import shutil
 
-from collectors.notify import MOSCOW, ensure_private, send
+from collectors.notify import MOSCOW, ensure_private, is_quiet, send, send_all
 
 
 APP_URL = "https://konicaru.github.io/tv_program_match/"
@@ -258,16 +263,37 @@ def deliver(messages: list[str]) -> None:
     if not messages or not token or not chat_id:
         return
     ensure_private(token, chat_id)
-    for text in messages:
-        send(token, chat_id, text)
+    send_all(messages, lambda text: send(token, chat_id, text))
+
+
+SEEN_FILES = ("status.json", "schedule.json", "ibu/status.json")
+
+
+def report_sources(seen: Path, data: Path) -> None:
+    """Report what changed since the last check and remember the current state."""
+    messages = []
+    if (seen / "status.json").exists():  # the very first check only remembers
+        messages = plan_source_alerts(
+            read_json(seen / "status.json"), read_json(data / "status.json"),
+            read_json(seen / "ibu" / "status.json"), read_json(data / "ibu" / "status.json"),
+            read_json(seen / "schedule.json"), read_json(data / "schedule.json"),
+            read_json(data / "ibu" / "season.json"))
+    try:
+        deliver(messages)
+    finally:
+        # Like the reminders: a message Telegram refused is not repeated on every run.
+        for name in SEEN_FILES:
+            if (data / name).exists():
+                (seen / name).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(data / name, seen / name)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    sources = commands.add_parser("sources", help="Сравнить состояние источников до и после сбора")
-    sources.add_argument("--before", type=Path, required=True, help="Папка с данными до сбора")
-    sources.add_argument("--after", type=Path, default=Path("public/data"))
+    sources = commands.add_parser("sources", help="Сообщить, что изменилось в источниках с прошлой проверки")
+    sources.add_argument("--seen", type=Path, required=True, help="Папка с состоянием на прошлую проверку")
+    sources.add_argument("--data", type=Path, default=Path("public/data"))
     workflow = commands.add_parser("workflow", help="Сообщить о сбое шагов запуска GitHub Actions")
     workflow.add_argument("--name", required=True)
     workflow.add_argument("--jobs", type=Path, required=True, help="JSON из gh run view --json jobs")
@@ -276,17 +302,15 @@ def main() -> None:
     workflow.add_argument("--only-first", action="store_true", help="Не повторять, пока сбой не пройдёт")
     args = parser.parse_args()
 
+    if is_quiet():
+        print("Тихие часы (21:00–10:00 МСК): о сбоях сообщит первый дневной запуск")
+        return
     if args.command == "sources":
-        messages = plan_source_alerts(
-            read_json(args.before / "status.json"), read_json(args.after / "status.json"),
-            read_json(args.before / "ibu" / "status.json"), read_json(args.after / "ibu" / "status.json"),
-            read_json(args.before / "schedule.json"), read_json(args.after / "schedule.json"),
-            read_json(args.after / "ibu" / "season.json"))
+        report_sources(args.seen, args.data)
     else:
         jobs = (read_json(args.jobs) or {}).get("jobs", [])
         text = plan_workflow_alert(args.name, jobs, args.run_url, args.previous or None, args.only_first)
-        messages = [text] if text else []
-    deliver(messages)
+        deliver([text] if text else [])
 
 
 if __name__ == "__main__":

@@ -1,12 +1,14 @@
 name: Telegram reminders
 
-# Every 10 minutes from 09:00 to 23:59 Moscow time: the 09:00 digest and reminders
-# about 40 minutes before each first showing. GitHub may start a scheduled run a few
-# minutes late, which the 45-minute window absorbs. Sent messages are remembered in
-# the Actions cache, so nothing is committed.
+# The only workflow that writes to the user: digests, reminders about 40 minutes before each
+# first showing, and what broke in the other workflows. Messages go out only from 10:00 to
+# 21:00 Moscow time. GitHub starts scheduled runs hours late (often at night), so the window
+# is checked when the run starts, not by the cron: a run outside it does nothing. The cron
+# begins at 07:00 because late starts then fall into the window. What was sent is
+# remembered in the Actions cache, so nothing is committed.
 on:
   schedule:
-    - cron: "*/10 6-20 * * *"
+    - cron: "*/10 4-17 * * *"
   workflow_dispatch:
     inputs:
       test:
@@ -16,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: telegram-reminders
@@ -32,13 +35,19 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Check the quiet hours
+        id: window
+        run: python -c "from collectors.notify import is_quiet; print('quiet=' + str(is_quiet()).lower())" >> "$GITHUB_OUTPUT"
+
       - uses: actions/cache/restore@v4
+        if: steps.window.outputs.quiet == 'false' || inputs.test
         with:
           path: .notify-state
           key: notify-state-${{ github.run_id }}
           restore-keys: notify-state-
 
       - name: Send due messages
+        if: steps.window.outputs.quiet == 'false' || inputs.test
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -47,8 +56,40 @@ jobs:
           mkdir -p .notify-state
           python -m collectors.notify $TEST
 
+      # Sources that broke or work again, and World Cup races without an airing.
+      - name: Report source changes
+        if: always() && steps.window.outputs.quiet == 'false'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m collectors.alert sources --seen .notify-state/sources
+
+      # The latest run of each workflow, if it failed and was not reported yet.
+      - name: Report failed runs
+        if: always() && steps.window.outputs.quiet == 'false'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          report() {
+            local seen=".notify-state/reported-$1" id conclusion
+            read -r id conclusion < <(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$1" --status completed --limit 1 \
+              --json databaseId,conclusion --jq '.[] | "\(.databaseId) \(.conclusion)"') || return 0
+            if [ "$conclusion" != failure ] || [ "$(cat "$seen" 2>/dev/null)" = "$id" ]; then return 0; fi
+            gh run view "$id" --repo "$GITHUB_REPOSITORY" --json jobs > "$RUNNER_TEMP/jobs.json"
+            echo "$id" > "$seen"
+            python -m collectors.alert workflow --name "$2" --jobs "$RUNNER_TEMP/jobs.json" \
+              --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$id"
+          }
+          mkdir -p .notify-state
+          report collect.yml "Сбор расписания"
+          report deploy.yml "Публикация сайта"
+
       - uses: actions/cache/save@v4
-        if: always()
+        if: always() && steps.window.outputs.quiet == 'false'
         with:
           path: .notify-state
           key: notify-state-${{ github.run_id }}
