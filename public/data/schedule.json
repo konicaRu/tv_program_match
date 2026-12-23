@@ -1,54 +1,7 @@
 {
   "schedule_version": 1,
-  "generated_at": "2026-12-22T21:26:08Z",
+  "generated_at": "2026-12-23T21:18:32Z",
   "events": [
-    {
-      "event_id": "kubok-mezhdunarodnoy-ligi-single-mixed-relay-mixed-2026-12-23",
-      "kind": "race",
-      "title": "Кубок Международной Лиги. Одиночная смешанная эстафета",
-      "competition": "Кубок Международной Лиги",
-      "discipline": "Одиночная смешанная эстафета",
-      "gender": "mixed",
-      "category": "unknown",
-      "broadcasts": [
-        {
-          "broadcast_id": "match-arena-1797986400",
-          "platform": "MATCH",
-          "channel": "Матч Арена",
-          "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-          "type": "replay",
-          "start_utc": "2026-12-23T00:40:00Z",
-          "end_utc": "2026-12-23T02:30:00Z",
-          "url": null,
-          "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-22",
-          "verified_at": "2026-12-22T21:26:08Z"
-        },
-        {
-          "broadcast_id": "match-strana-1797994800",
-          "platform": "MATCH",
-          "channel": "Матч Страна",
-          "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-          "type": "replay",
-          "start_utc": "2026-12-23T03:00:00Z",
-          "end_utc": "2026-12-23T03:55:00Z",
-          "url": null,
-          "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-23",
-          "verified_at": "2026-12-22T21:26:08Z"
-        },
-        {
-          "broadcast_id": "match-strana-1798033500",
-          "platform": "MATCH",
-          "channel": "Матч Страна",
-          "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-          "type": "replay",
-          "start_utc": "2026-12-23T13:45:00Z",
-          "end_utc": "2026-12-23T14:45:00Z",
-          "url": null,
-          "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-23",
-          "verified_at": "2026-12-22T21:26:08Z"
-        }
-      ]
-    },
     {
       "event_id": "kubok-mezhdunarodnoy-ligi-single-mixed-relay-mixed-2026-12-26",
       "kind": "race",
@@ -68,7 +21,7 @@
           "end_utc": "2026-12-26T19:00:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-26",
-          "verified_at": "2026-12-22T21:26:08Z"
+          "verified_at": "2026-12-23T21:18:32Z"
         }
       ]
     }
