@@ -1,6 +1,6 @@
 {
   "schedule_version": 1,
-  "generated_at": "2026-12-23T21:18:32Z",
+  "generated_at": "2026-12-24T11:25:15Z",
   "events": [
     {
       "event_id": "kubok-mezhdunarodnoy-ligi-single-mixed-relay-mixed-2026-12-26",
@@ -16,12 +16,12 @@
           "platform": "MATCH",
           "channel": "Матч Арена",
           "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-          "type": "replay",
+          "type": "unknown",
           "start_utc": "2026-12-26T18:00:00Z",
           "end_utc": "2026-12-26T19:00:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-26",
-          "verified_at": "2026-12-23T21:18:32Z"
+          "verified_at": "2026-12-24T11:25:15Z"
         }
       ]
     }

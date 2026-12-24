@@ -1,79 +1,13 @@
 {
   "source": "match_guide",
-  "fetched_at": "2026-12-22T11:29:03Z",
+  "fetched_at": "2026-12-24T11:25:15Z",
   "broadcasts": [
-    {
-      "broadcast_id": "match-matchtv-1797936300",
-      "platform": "MATCH",
-      "channel": "Матч ТВ",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Прямая трансляция из Московской области",
-      "type": "live",
-      "start_utc": "2026-12-22T10:45:00Z",
-      "end_utc": "2026-12-22T12:30:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/matchtv?date=2026-12-22"
-    },
-    {
-      "broadcast_id": "match-arena-1797936300",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Прямая трансляция из Московской области",
-      "type": "live",
-      "start_utc": "2026-12-22T10:45:00Z",
-      "end_utc": "2026-12-22T12:30:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-22"
-    },
-    {
-      "broadcast_id": "match-strana-1797963900",
-      "platform": "MATCH",
-      "channel": "Матч Страна",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-      "type": "replay",
-      "start_utc": "2026-12-22T18:25:00Z",
-      "end_utc": "2026-12-22T20:05:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-22"
-    },
-    {
-      "broadcast_id": "match-arena-1797986400",
-      "platform": "MATCH",
-      "channel": "Матч Арена",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-      "type": "replay",
-      "start_utc": "2026-12-23T00:40:00Z",
-      "end_utc": "2026-12-23T02:30:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-22"
-    },
-    {
-      "broadcast_id": "match-strana-1797994800",
-      "platform": "MATCH",
-      "channel": "Матч Страна",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-      "type": "replay",
-      "start_utc": "2026-12-23T03:00:00Z",
-      "end_utc": "2026-12-23T03:55:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-23"
-    },
-    {
-      "broadcast_id": "match-strana-1798033500",
-      "platform": "MATCH",
-      "channel": "Матч Страна",
-      "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-      "type": "replay",
-      "start_utc": "2026-12-23T13:45:00Z",
-      "end_utc": "2026-12-23T14:45:00Z",
-      "url": null,
-      "source_url": "https://matchtv.ru/tvguide/strana?date=2026-12-23"
-    },
     {
       "broadcast_id": "match-arena-1798308000",
       "platform": "MATCH",
       "channel": "Матч Арена",
       "title": "Биатлон. Кубок Международной Лиги. Одиночная смешанная эстафета. Трансляция из Московской области",
-      "type": "replay",
+      "type": "unknown",
       "start_utc": "2026-12-26T18:00:00Z",
       "end_utc": "2026-12-26T19:00:00Z",
       "url": null,
