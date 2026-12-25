@@ -1,11 +1,12 @@
 {
-  "checked_at": "2026-12-25T11:29:09Z",
-  "last_success": "2026-12-25T11:29:09Z",
+  "checked_at": "2026-12-25T21:18:16Z",
+  "last_success": "2026-12-25T21:18:16Z",
   "stale": true,
   "errors": {
-    "https://matchtv.ru/tvguide/strana?date=2026-12-31": "<urlopen error timed out>",
+    "https://matchtv.ru/tvguide/arena?date=2026-12-31": "HTTP Error 500: Internal Server Error",
     "https://matchtv.ru/biathlon/live?date=30-12-2026": "HTTP Error 404: Not Found",
-    "https://matchtv.ru/biathlon/live?date=31-12-2026": "HTTP Error 404: Not Found"
+    "https://matchtv.ru/biathlon/live?date=31-12-2026": "HTTP Error 404: Not Found",
+    "https://matchtv.ru/biathlon/live?date=01-01-2027": "HTTP Error 404: Not Found"
   },
   "unpublished": [
     "https://matchtv.ru/tvguide/matchtv?date=2026-12-28",
@@ -24,16 +25,20 @@
     "https://matchtv.ru/tvguide/igra?date=2026-12-30",
     "https://matchtv.ru/tvguide/premier?date=2026-12-30",
     "https://matchtv.ru/tvguide/matchtv?date=2026-12-31",
-    "https://matchtv.ru/tvguide/arena?date=2026-12-31",
+    "https://matchtv.ru/tvguide/strana?date=2026-12-31",
     "https://matchtv.ru/tvguide/igra?date=2026-12-31",
-    "https://matchtv.ru/tvguide/premier?date=2026-12-31"
+    "https://matchtv.ru/tvguide/premier?date=2026-12-31",
+    "https://matchtv.ru/tvguide/matchtv?date=2027-01-01",
+    "https://matchtv.ru/tvguide/strana?date=2027-01-01",
+    "https://matchtv.ru/tvguide/igra?date=2027-01-01",
+    "https://matchtv.ru/tvguide/premier?date=2027-01-01"
   ],
   "sources": {
     "match_guide": {
       "last_success": "2026-12-24T11:25:15Z",
       "stale": true,
       "errors": {
-        "https://matchtv.ru/tvguide/strana?date=2026-12-31": "<urlopen error timed out>"
+        "https://matchtv.ru/tvguide/arena?date=2026-12-31": "HTTP Error 500: Internal Server Error"
       }
     },
     "match_live": {
@@ -41,21 +46,22 @@
       "stale": true,
       "errors": {
         "https://matchtv.ru/biathlon/live?date=30-12-2026": "HTTP Error 404: Not Found",
-        "https://matchtv.ru/biathlon/live?date=31-12-2026": "HTTP Error 404: Not Found"
+        "https://matchtv.ru/biathlon/live?date=31-12-2026": "HTTP Error 404: Not Found",
+        "https://matchtv.ru/biathlon/live?date=01-01-2027": "HTTP Error 404: Not Found"
       }
     },
     "match_telegram": {
-      "last_success": "2026-12-25T11:29:09Z",
+      "last_success": "2026-12-25T21:18:16Z",
       "stale": false,
       "errors": {}
     },
     "okko_telegram": {
-      "last_success": "2026-12-25T11:29:09Z",
+      "last_success": "2026-12-25T21:18:16Z",
       "stale": false,
       "errors": {}
     },
     "okko_sport": {
-      "last_success": "2026-12-25T11:29:09Z",
+      "last_success": "2026-12-25T21:18:16Z",
       "stale": false,
       "errors": {}
     }
