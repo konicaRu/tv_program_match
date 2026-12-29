@@ -1,6 +1,6 @@
 {
   "schedule_version": 1,
-  "generated_at": "2026-12-29T00:37:11Z",
+  "generated_at": "2026-12-29T22:12:19Z",
   "events": [
     {
       "event_id": "kubok-mezhdunarodnoy-ligi-single-mixed-relay-mixed-2026-12-30",
@@ -21,7 +21,7 @@
           "end_utc": "2026-12-30T06:05:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-30",
-          "verified_at": "2026-12-29T00:37:11Z"
+          "verified_at": "2026-12-29T22:12:19Z"
         },
         {
           "broadcast_id": "match-arena-1798650900",
@@ -33,7 +33,7 @@
           "end_utc": "2026-12-30T18:15:00Z",
           "url": null,
           "source_url": "https://matchtv.ru/tvguide/arena?date=2026-12-30",
-          "verified_at": "2026-12-29T00:37:11Z"
+          "verified_at": "2026-12-29T22:12:19Z"
         }
       ]
     }
@@ -49,7 +49,19 @@
       "end_utc": "2027-01-04T10:55:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/biathlon/live?date=04-01-2027",
-      "verified_at": "2026-12-29T00:37:11Z"
+      "verified_at": "2026-12-29T22:12:19Z"
+    },
+    {
+      "broadcast_id": "match-igra-1799134200",
+      "platform": "MATCH",
+      "channel": "МАТЧ! ИГРА",
+      "title": "Лыжные гонки. Технониколь Гонка чемпионов. Смешанная эстафета",
+      "type": "unknown",
+      "start_utc": "2027-01-05T07:30:00Z",
+      "end_utc": "2027-01-05T10:05:00Z",
+      "url": null,
+      "source_url": "https://matchtv.ru/biathlon/live?date=05-01-2027",
+      "verified_at": "2026-12-29T22:12:19Z"
     }
   ]
 }
