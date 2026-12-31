@@ -1,62 +1,48 @@
 {
-  "checked_at": "2026-12-30T22:02:43Z",
-  "last_success": "2026-12-30T22:02:43Z",
-  "stale": true,
-  "errors": {
-    "https://matchtv.ru/tvguide/igra?date=2026-12-31": "<urlopen error timed out>",
-    "https://matchtv.ru/tvguide/arena?date=2027-01-01": "<urlopen error timed out>",
-    "https://matchtv.ru/tvguide/matchtv?date=2027-01-03": "<urlopen error timed out>",
-    "https://matchtv.ru/tvguide/arena?date=2027-01-04": "<urlopen error timed out>",
-    "https://matchtv.ru/tvguide/premier?date=2027-01-05": "<urlopen error timed out>",
-    "https://matchtv.ru/tvguide/igra?date=2027-01-06": "<urlopen error timed out>",
-    "https://matchtv.ru/biathlon/live?date=05-01-2027": "<urlopen error timed out>"
-  },
+  "checked_at": "2026-12-31T12:14:07Z",
+  "last_success": "2026-12-31T12:14:07Z",
+  "stale": false,
+  "errors": {},
   "unpublished": [
     "https://matchtv.ru/tvguide/matchtv?date=2027-01-04",
     "https://matchtv.ru/tvguide/strana?date=2027-01-04",
+    "https://matchtv.ru/tvguide/arena?date=2027-01-04",
     "https://matchtv.ru/tvguide/igra?date=2027-01-04",
     "https://matchtv.ru/tvguide/premier?date=2027-01-04",
     "https://matchtv.ru/tvguide/matchtv?date=2027-01-05",
     "https://matchtv.ru/tvguide/strana?date=2027-01-05",
     "https://matchtv.ru/tvguide/arena?date=2027-01-05",
     "https://matchtv.ru/tvguide/igra?date=2027-01-05",
+    "https://matchtv.ru/tvguide/premier?date=2027-01-05",
     "https://matchtv.ru/tvguide/matchtv?date=2027-01-06",
     "https://matchtv.ru/tvguide/strana?date=2027-01-06",
     "https://matchtv.ru/tvguide/arena?date=2027-01-06",
+    "https://matchtv.ru/tvguide/igra?date=2027-01-06",
     "https://matchtv.ru/tvguide/premier?date=2027-01-06"
   ],
   "sources": {
     "match_guide": {
-      "last_success": "2026-12-30T11:48:56Z",
-      "stale": true,
-      "errors": {
-        "https://matchtv.ru/tvguide/igra?date=2026-12-31": "<urlopen error timed out>",
-        "https://matchtv.ru/tvguide/arena?date=2027-01-01": "<urlopen error timed out>",
-        "https://matchtv.ru/tvguide/matchtv?date=2027-01-03": "<urlopen error timed out>",
-        "https://matchtv.ru/tvguide/arena?date=2027-01-04": "<urlopen error timed out>",
-        "https://matchtv.ru/tvguide/premier?date=2027-01-05": "<urlopen error timed out>",
-        "https://matchtv.ru/tvguide/igra?date=2027-01-06": "<urlopen error timed out>"
-      }
+      "last_success": "2026-12-31T12:14:07Z",
+      "stale": false,
+      "errors": {}
     },
     "match_live": {
-      "last_success": "2026-12-30T11:48:56Z",
-      "stale": true,
-      "errors": {
-        "https://matchtv.ru/biathlon/live?date=05-01-2027": "<urlopen error timed out>"
-      }
+      "last_success": "2026-12-31T12:14:07Z",
+      "stale": false,
+      "errors": {}
     },
     "match_telegram": {
-      "last_success": "2026-12-30T22:02:43Z",
+      "last_success": "2026-12-31T12:14:07Z",
       "stale": false,
       "errors": {}
     },
     "okko_telegram": {
-      "last_success": "2026-12-30T22:02:43Z",
+      "last_success": "2026-12-31T12:14:07Z",
       "stale": false,
       "errors": {}
     },
     "okko_sport": {
-      "last_success": "2026-12-30T22:02:43Z",
+      "last_success": "2026-12-31T12:14:07Z",
       "stale": false,
       "errors": {}
     }
