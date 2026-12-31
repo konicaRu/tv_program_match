@@ -261,36 +261,12 @@
       "first_race_utc": "2027-01-02T10:25:00Z",
       "races": [
         {
-          "race_id": "BT2627SWRLCP04SMSP",
-          "title": "Спринт · Мужчины · 10 км",
-          "discipline": "SP",
-          "gender": "men",
-          "km": "10",
-          "start_utc": "2027-01-02T10:25:00Z",
-          "state": "scheduled",
-          "has_startlist": false,
-          "has_results": false,
-          "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SMSP"
-        },
-        {
-          "race_id": "BT2627SWRLCP04SWSP",
-          "title": "Спринт · Женщины · 7.5 км",
-          "discipline": "SP",
-          "gender": "women",
-          "km": "7.5",
-          "start_utc": "2027-01-02T13:10:00Z",
-          "state": "scheduled",
-          "has_startlist": false,
-          "has_results": false,
-          "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SWSP"
-        },
-        {
           "race_id": "BT2627SWRLCP04SMRL",
           "title": "Эстафета · Мужчины · 4x7.5 км",
           "discipline": "RL",
           "gender": "men",
           "km": "4x7.5",
-          "start_utc": "2027-01-03T10:35:00Z",
+          "start_utc": "2027-01-02T10:25:00Z",
           "state": "scheduled",
           "has_startlist": false,
           "has_results": false,
@@ -302,11 +278,35 @@
           "discipline": "RL",
           "gender": "women",
           "km": "4x6",
-          "start_utc": "2027-01-03T13:15:00Z",
+          "start_utc": "2027-01-02T13:10:00Z",
           "state": "scheduled",
           "has_startlist": false,
           "has_results": false,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SWRL"
+        },
+        {
+          "race_id": "BT2627SWRLCP04SMSP",
+          "title": "Спринт · Мужчины · 10 км",
+          "discipline": "SP",
+          "gender": "men",
+          "km": "10",
+          "start_utc": "2027-01-03T10:35:00Z",
+          "state": "scheduled",
+          "has_startlist": false,
+          "has_results": false,
+          "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SMSP"
+        },
+        {
+          "race_id": "BT2627SWRLCP04SWSP",
+          "title": "Спринт · Женщины · 7.5 км",
+          "discipline": "SP",
+          "gender": "women",
+          "km": "7.5",
+          "start_utc": "2027-01-03T13:15:00Z",
+          "state": "scheduled",
+          "has_startlist": false,
+          "has_results": false,
+          "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SWSP"
         }
       ]
     },
