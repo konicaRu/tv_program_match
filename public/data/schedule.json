@@ -1,7 +1,77 @@
 {
   "schedule_version": 1,
-  "generated_at": "2026-12-30T22:02:43Z",
-  "events": [],
+  "generated_at": "2027-01-01T22:14:07Z",
+  "events": [
+    {
+      "event_id": "kubok-mira-relay-men-2027-01-02",
+      "kind": "race",
+      "title": "Кубок мира. Эстафета",
+      "competition": "Кубок мира",
+      "discipline": "Эстафета",
+      "gender": "men",
+      "category": "international",
+      "broadcasts": [
+        {
+          "broadcast_id": "okko-relay-men-1798885500",
+          "platform": "OKKO",
+          "channel": "Okko",
+          "title": "Биатлон. Кубок мира. Эстафета. Мужчины",
+          "type": "unknown",
+          "start_utc": "2027-01-02T10:25:00Z",
+          "end_utc": null,
+          "url": "https://t.me/okkowintersport/2947",
+          "source_url": "https://t.me/okkowintersport/2947",
+          "verified_at": "2027-01-01T22:14:07Z"
+        }
+      ]
+    },
+    {
+      "event_id": "kubok-mira-relay-women-2027-01-02",
+      "kind": "race",
+      "title": "Кубок мира. Эстафета",
+      "competition": "Кубок мира",
+      "discipline": "Эстафета",
+      "gender": "women",
+      "category": "international",
+      "broadcasts": [
+        {
+          "broadcast_id": "okko-relay-women-1798895400",
+          "platform": "OKKO",
+          "channel": "Okko",
+          "title": "Биатлон. Кубок мира. Эстафета. Женщины",
+          "type": "unknown",
+          "start_utc": "2027-01-02T13:10:00Z",
+          "end_utc": null,
+          "url": "https://t.me/okkowintersport/2947",
+          "source_url": "https://t.me/okkowintersport/2947",
+          "verified_at": "2027-01-01T22:14:07Z"
+        }
+      ]
+    },
+    {
+      "event_id": "kubok-mira-sprint-women-2027-01-05",
+      "kind": "race",
+      "title": "Кубок мира. Спринт",
+      "competition": "Кубок мира",
+      "discipline": "Спринт",
+      "gender": "women",
+      "category": "international",
+      "broadcasts": [
+        {
+          "broadcast_id": "okko-sprint-women-1799154900",
+          "platform": "OKKO",
+          "channel": "Okko",
+          "title": "Биатлон. Кубок мира. Спринт. Женщины",
+          "type": "unknown",
+          "start_utc": "2027-01-05T13:15:00Z",
+          "end_utc": null,
+          "url": "https://t.me/okkowintersport/2947",
+          "source_url": "https://t.me/okkowintersport/2947",
+          "verified_at": "2027-01-01T22:14:07Z"
+        }
+      ]
+    }
+  ],
   "unmatched": [
     {
       "broadcast_id": "match-matchtv-1799047800",
@@ -13,7 +83,7 @@
       "end_utc": "2027-01-04T10:55:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/biathlon/live?date=04-01-2027",
-      "verified_at": "2026-12-30T22:02:43Z"
+      "verified_at": "2027-01-01T22:14:07Z"
     },
     {
       "broadcast_id": "match-igra-1799134200",
@@ -25,7 +95,7 @@
       "end_utc": "2027-01-05T10:05:00Z",
       "url": null,
       "source_url": "https://matchtv.ru/biathlon/live?date=05-01-2027",
-      "verified_at": "2026-12-30T22:02:43Z"
+      "verified_at": "2027-01-01T22:14:07Z"
     }
   ]
 }

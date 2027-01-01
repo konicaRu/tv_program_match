@@ -258,7 +258,7 @@
       "kind": "Кубок мира",
       "start_date": "2026-12-31",
       "end_date": "2027-01-03",
-      "first_race_utc": "2027-01-02T10:25:00Z",
+      "first_race_utc": "2027-01-02T10:30:00Z",
       "races": [
         {
           "race_id": "BT2627SWRLCP04SMRL",
@@ -266,9 +266,9 @@
           "discipline": "RL",
           "gender": "men",
           "km": "4x7.5",
-          "start_utc": "2027-01-02T10:25:00Z",
-          "state": "scheduled",
-          "has_startlist": false,
+          "start_utc": "2027-01-02T10:30:00Z",
+          "state": "startlist",
+          "has_startlist": true,
           "has_results": false,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SMRL"
         },
@@ -279,8 +279,8 @@
           "gender": "women",
           "km": "4x6",
           "start_utc": "2027-01-02T13:10:00Z",
-          "state": "scheduled",
-          "has_startlist": false,
+          "state": "startlist",
+          "has_startlist": true,
           "has_results": false,
           "url": "https://www.biathlonworld.com/startlist/BT2627SWRLCP04SWRL"
         },
