@@ -1,32 +1,36 @@
 {
-  "checked_at": "2027-01-01T22:14:07Z",
-  "last_success": "2027-01-01T22:14:07Z",
-  "stale": false,
-  "errors": {},
+  "checked_at": "2027-01-02T11:24:55Z",
+  "last_success": "2027-01-02T11:24:55Z",
+  "stale": true,
+  "errors": {
+    "https://matchtv.ru/tvguide/premier?date=2027-01-05": "The read operation timed out"
+  },
   "unpublished": [],
   "sources": {
     "match_guide": {
       "last_success": "2027-01-01T22:14:07Z",
-      "stale": false,
-      "errors": {}
+      "stale": true,
+      "errors": {
+        "https://matchtv.ru/tvguide/premier?date=2027-01-05": "The read operation timed out"
+      }
     },
     "match_live": {
-      "last_success": "2027-01-01T22:14:07Z",
+      "last_success": "2027-01-02T11:24:55Z",
       "stale": false,
       "errors": {}
     },
     "match_telegram": {
-      "last_success": "2027-01-01T22:14:07Z",
+      "last_success": "2027-01-02T11:24:55Z",
       "stale": false,
       "errors": {}
     },
     "okko_telegram": {
-      "last_success": "2027-01-01T22:14:07Z",
+      "last_success": "2027-01-02T11:24:55Z",
       "stale": false,
       "errors": {}
     },
     "okko_sport": {
-      "last_success": "2027-01-01T22:14:07Z",
+      "last_success": "2027-01-02T11:24:55Z",
       "stale": false,
       "errors": {}
     }
